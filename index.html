@@ -16,6 +16,8 @@ button{background:#b89a57;color:#1d2226}button:hover{background:#cbb075;filter:n
 .step{background:#b89a57;color:#1d2226}
 .metric.highlight{background:#1d2226}.metric.highlight .v{color:#cbb075}
 ::selection{background:#b89a57;color:#1d2226}
+/* tela estreita: cada faixa vira um bloco com as quatro informações à vista */
+@media(max-width:700px){table{min-width:0}table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 14px;border-bottom:1px solid var(--line)}tr:last-child{border-bottom:0}td,tr:last-child td{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;padding:3px 0;border:0}td:first-child{font-weight:700}td:nth-child(n+2)::before{color:var(--muted)}td:nth-child(2)::before{content:"Base utilizada"}td:nth-child(3)::before{content:"Alíquota"}td:nth-child(4)::before{content:"Contribuição"}}
   </style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
